@@ -1,0 +1,4 @@
+framework module PayUDesignLibrary {
+  header "PayUDesignLibrary-Swift.h"
+  requires objc
+}
